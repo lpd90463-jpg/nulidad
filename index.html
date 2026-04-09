@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber-Expediente: Nulidades Ley 603 - Versión Extendida</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Rajdhani:wght@300;500;700&display=swap');
+
+        :root {
+            --neon-cyan: #00f3ff;
+            --neon-magenta: #ff00ff;
+            --bg-dark: #050505;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            font-family: 'Rajdhani', sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Fondo Animado de Partículas */
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            opacity: 0.2;
+        }
+
+        .cyber-title {
+            font-family: 'Orbitron', sans-serif;
+            text-shadow: 0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan);
+            letter-spacing: 5px;
+        }
+
+        .glass-card {
+            background: rgba(10, 10, 20, 0.7);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(0, 243, 255, 0.2);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+            transition: all 0.4s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--neon-magenta);
+            box-shadow: 0 0 40px rgba(255, 0, 255, 0.1);
+        }
+
+        .image-placeholder {
+            background: linear-gradient(45deg, #0f172a, #1e293b);
+            border: 2px dashed rgba(0, 243, 255, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .image-placeholder::after {
+            content: "ESPERANDO CARGA DE ARCHIVO...";
+            position: absolute;
+            bottom: 5px;
+            font-size: 8px;
+            color: var(--neon-cyan);
+            letter-spacing: 2px;
+            font-family: 'Orbitron';
+        }
+
+        .neon-border-cyan { border-left: 4px solid var(--neon-cyan); }
+        .neon-border-magenta { border-left: 4px solid var(--neon-magenta); }
+
+        .scanline {
+            width: 100%;
+            height: 3px;
+            background: rgba(0, 243, 255, 0.2);
+            position: absolute;
+            animation: scan 6s linear infinite;
+            z-index: 10;
+            box-shadow: 0 0 10px var(--neon-cyan);
+        }
+
+        @keyframes scan {
+            0% { top: -10%; }
+            100% { top: 110%; }
+        }
+
+        .tag {
+            font-size: 0.7rem;
+            padding: 4px 12px;
+            background: rgba(0, 243, 255, 0.1);
+            border: 1px solid var(--neon-cyan);
+            color: var(--neon-cyan);
+            font-weight: bold;
+        }
+
+        .law-icon-box {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .law-icon-box:hover {
+            transform: scale(1.05);
+            background: rgba(0, 243, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="max-w-7xl mx-auto relative z-20">
+        
+        <!-- HEADER -->
+        <header class="flex flex-col md:flex-row justify-between items-center mb-12 border-b border-cyan-500/30 pb-8">
+            <div class="mb-6 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-black cyber-title uppercase italic">NULIDAD MATRIMONIAL</h1>
+                <p class="text-cyan-400 tracking-[0.4em] text-xs mt-2 uppercase">Protocolo de Investigación Jurídica // Bolivia LEY 603</p>
+            </div>
+            <div class="bg-black/50 p-4 border border-cyan-500/50 rounded-lg text-right">
+                <p class="text-[10px] text-cyan-500 mono uppercase mb-1 italic">Estado del Sistema</p>
+            </div>
+        </header>
+
+        <!-- CASO 1: PAMELA ANDERSON -->
+        <div class="grid grid-cols-1 gap-8 mb-16">
+            <section class="glass-card rounded-2xl overflow-hidden relative">
+                <div class="scanline"></div>
+                
+                <div class="p-8 border-b border-white/10 flex flex-col md:flex-row justify-between items-center bg-cyan-900/10">
+                    <div>
+                        <span class="tag mb-2 inline-block">ID: CASE_01_MALIBU</span>
+                        <h2 class="text-4xl font-black text-white uppercase italic">Pamela Anderson & Jon Peters</h2>
+                        <p class="text-cyan-400 font-bold tracking-widest text-sm italic">CAUSAL: INEXISTENCIA DE PROYECTO DE VIDA COMÚN</p>
+                    </div>
+                    <div class="text-5xl text-cyan-500/30 font-black italic select-none hidden md:block">2020</div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 p-8">
+                    
+                    <!-- Columna de Imágenes -->
+                    <div class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="image-placeholder aspect-square rounded-xl">
+                                <img src="imagenes/descarga.jpg" class="w-full h-full object-cover">
+                                
+                                
+                            </div>
+                            <div class="image-placeholder aspect-square rounded-xl">
+                                <img src="imagenes/images.jpg" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="image-placeholder h-40 rounded-xl">
+                            <img src="imagenes/images (1).jpg" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Columna de Datos y Sinopsis -->
+                    <div class="space-y-6">
+                        <div class="neon-border-cyan bg-cyan-950/20 p-6 rounded-r-xl">
+                            <h3 class="text-xs font-black text-cyan-400 uppercase tracking-widest mb-3 italic">SINOPSIS DEL CASO</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed italic">
+                                La unión duró únicamente 12 días. Se separaron antes de que el acta fuera formalmente procesada. Ambos alegaron una decisión impulsiva y una falta de compromiso real con la institución matrimonial.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-black/40 p-5 rounded-xl border border-white/5">
+                            <h3 class="text-xs font-black text-slate-400 uppercase mb-4 tracking-widest">FUNDAMENTACIÓN JURÍDICA</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="w-1 h-10 bg-cyan-500 mr-4"></div>
+                                    <div>
+                                        <p class="text-white text-sm font-bold">Elemento #1: Brevedad Extrema</p>
+                                        <p class="text-[11px] text-slate-400 uppercase italic">Demuestra la ausencia de consolidación del afecto.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-1 h-10 bg-cyan-500 mr-4"></div>
+                                    <div>
+                                        <p class="text-white text-sm font-bold">Elemento #2: Falta de Consentimiento Reflexivo</p>
+                                        <p class="text-[11px] text-slate-400 uppercase italic">Impulsividad vicia la voluntad seria.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna de Artículos (Visual) -->
+                    <div class="space-y-4">
+                        <h3 class="text-xs font-black text-cyan-400 uppercase tracking-widest mb-4">ANÁLISIS LEY 603 BOLIVIA</h3>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="law-icon-box p-4 border border-cyan-500/20 flex items-center space-x-4">
+                                <div class="w-12 h-12 flex-shrink-0">
+                                    <img src="imagenes/img_1.png" class="w-full h-full object-cover">    
+                                </div>
+                                
+                                <div>
+                                    <p class="text-xs font-bold text-white uppercase">Art. 137 (Naturaleza y condiciones)</p>
+                                    <p class="text-[10px] text-slate-400 italic">El proyecto de vida en común es el fin social.</p>
+                                </div>
+                            </div>
+                            <div class="law-icon-box p-4 border border-cyan-500/20 flex items-center space-x-4">
+                                <div class="w-12 h-12 flex-shrink-0">
+                                    <img src="imagenes/img_1.png" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-white uppercase">Art. 138 (Consentimiento)</p>
+                                    <p class="text-[10px] text-slate-400 italic">Debe ser libre y consciente.</p>
+                                </div>
+                            </div>
+                            <div class="law-icon-box p-4 border border-cyan-500/20 flex items-center space-x-4">
+                                <div class="w-12 h-12 flex-shrink-0">
+                                    <img src="imagenes/img_3.png" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-white uppercase">Art. 168 Inc. D</p>
+                                    <p class="text-[10px] text-slate-400 italic">Incumplimiento de formalidades esenciales.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer de Caso (Pruebas) -->
+                <div class="bg-cyan-500/5 p-6 border-t border-cyan-500/20">
+                    <div class="flex flex-wrap gap-6 justify-center">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-file-signature text-cyan-500"></i>
+                            <span class="text-[11px] font-bold uppercase mono tracking-widest text-slate-300">PRUEBA DOCUMENTAL: AUSENCIA SERECI</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-comments text-cyan-500"></i>
+                            <span class="text-[11px] font-bold uppercase mono tracking-widest text-slate-300">PRUEBA TESTIFICAL: CARÁCTER SIMBÓLICO</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- CASO 2: RENEE ZELLWEGER -->
+        <div class="grid grid-cols-1 gap-8 mb-16">
+            <section class="glass-card rounded-2xl overflow-hidden relative border-magenta-500/20">
+                <div class="scanline" style="animation-delay: 2s; background: rgba(255,0,255,0.2); box-shadow: 0 0 10px var(--neon-magenta);"></div>
+                
+                <div class="p-8 border-b border-white/10 flex flex-col md:flex-row justify-between items-center bg-magenta-900/10">
+                    <div>
+                        <span class="tag mb-2 inline-block" style="color: var(--neon-magenta); border-color: var(--neon-magenta);">ID: CASE_02_FRAUD</span>
+                        <h2 class="text-4xl font-black text-white uppercase italic">Renée Zellweger & Kenny Chesney</h2>
+                        <p class="text-magenta-400 font-bold tracking-widest text-sm italic">CAUSAL: DOLO Y ERROR SOBRE CUALIDADES ESENCIALES</p>
+                    </div>
+                    <div class="text-5xl text-magenta-500/30 font-black italic select-none hidden md:block">2005</div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 p-8">
+                    
+                    <!-- Columna de Imágenes -->
+                    <div class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="image-placeholder aspect-square rounded-xl" style="border-color: var(--neon-magenta);">
+                                <img src="imagenes/caso_1.jpg" class="w-full h-full object-cover">
+                            </div>
+                            <div class="image-placeholder aspect-square rounded-xl" style="border-color: var(--neon-magenta);">
+                                <img src="imagenes/private_beach.webp" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="image-placeholder h-40 rounded-xl" style="border-color: var(--neon-magenta);">
+                            <img src="imagenes/attachment-kenny-chesney-renee-zellweger-marriage.webp" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Columna de Datos y Sinopsis -->
+                    <div class="space-y-6">
+                        <div class="neon-border-magenta bg-magenta-950/20 p-6 rounded-r-xl">
+                            <h3 class="text-xs font-black text-magenta-400 uppercase tracking-widest mb-3 italic">SINOPSIS DEL INCIDENTE</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed italic">
+                                Demanda de nulidad tras 4 meses. Se utilizó legalmente el término "FRAUDE". Esto implica que Zellweger aceptó el matrimonio basándose en información falsa o en el ocultamiento de una cualidad esencial del cónyuge.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-black/40 p-5 rounded-xl border border-white/5">
+                            <h3 class="text-xs font-black text-slate-400 uppercase mb-4 tracking-widest">FUNDAMENTACIÓN JURÍDICA</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="w-1 h-10 bg-magenta-500 mr-4"></div>
+                                    <div>
+                                        <p class="text-white text-sm font-bold">Elemento #1: Dolo (Engaño)</p>
+                                        <p class="text-[11px] text-slate-400 uppercase italic">Ocultamiento de hechos esenciales para la vida común.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="w-1 h-10 bg-magenta-500 mr-4"></div>
+                                    <div>
+                                        <p class="text-white text-sm font-bold">Elemento #2: Vicio del Consentimiento</p>
+                                        <p class="text-[11px] text-slate-400 uppercase italic">El "SÍ" fue obtenido bajo premisas falsas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna de Artículos (Visual) -->
+                    <div class="space-y-4">
+                        <h3 class="text-xs font-black text-magenta-400 uppercase tracking-widest mb-4">ANÁLISIS LEY 603 BOLIVIA</h3>
+                        <div class="grid grid-cols-1 gap-3">
+                            <div class="law-icon-box p-4 border border-magenta-500/20 flex items-center space-x-4">
+                                <div class="w-12 h-12 flex-shrink-0" style="border-color: var(--neon-magenta);">
+                                    <img src="imagenes/consentimiento.png" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-white uppercase">Art. 138 (CONSENTIMIENTO)</p>
+                                    <p class="text-[10px] text-slate-400 italic">Especifica claramente que el consentimiento "debe expresarse sin que medie dolo o error".</p>
+                                </div>
+                            </div>
+                            <div class="law-icon-box p-4 border border-magenta-500/20 flex items-center space-x-4">
+                                <div class="w-12 h-12 flex-shrink-0" style="border-color: var(--neon-magenta);">
+                                    <img src="imagenes/img_4.png" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-white uppercase">Art. 168 Inc. E</p>
+                                    <p class="text-[10px] text-slate-400 italic">Nulidad por vicios en el consentimiento.</p>
+                                </div>
+                            </div>
+                            <div class="law-icon-box p-4 border border-magenta-500/20 flex items-center space-x-4">
+                                <div class="w-12 h-12 flex-shrink-0" style="border-color: var(--neon-magenta);">
+                                    <img src="imagenes/img_5.png" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-white uppercase">Art. 172 (Efectos de la nulidad)</p>
+                                    <p class="text-[10px] text-slate-400 italic">Retroactividad: El vínculo nunca existió.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer de Caso (Pruebas) -->
+                <div class="bg-magenta-500/5 p-6 border-t border-magenta-500/20">
+                    <div class="flex flex-wrap gap-6 justify-center">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-gavel text-magenta-500"></i>
+                            <span class="text-[11px] font-bold uppercase mono tracking-widest text-slate-300">PRUEBA: CONFESIÓN PROVOCADA</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-envelope-open-text text-magenta-500"></i>
+                            <span class="text-[11px] font-bold uppercase mono tracking-widest text-slate-300">PRUEBA DOCUMENTAL: MENSAJES PREVIOS</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-user-doctor text-magenta-500"></i>
+                            <span class="text-[11px] font-bold uppercase mono tracking-widest text-slate-300">PERICIAL: IMPACTO PSICOLÓGICO</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- DICTAMEN FINAL -->
+        <footer class="glass-card p-10 rounded-2xl border-t-4 border-cyan-500 shadow-[0_0_50px_rgba(0,243,255,0.1)] mb-10">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="text-6xl text-cyan-500 drop-shadow-[0_0_20px_var(--neon-cyan)] animate-pulse">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div class="flex-grow">
+                    <h3 class="text-2xl font-black italic uppercase tracking-[5px] text-white mb-4">Vía Procesal</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        De acuerdo con el <span class="text-cyan-400 font-bold">Artículo 421 de la Ley 603</span>, ambas acciones deben ser tramitadas por la <span class="text-white underline underline-offset-4 decoration-cyan-500 font-bold">VÍA ORDINARIA</span>. Esto se debe a la complejidad probatoria requerida para demostrar la inexistencia del proyecto de vida común (Caso Anderson) o la existencia de vicios del consentimiento por dolo (Caso Zellweger).
+                    </p>
+                    <div class="flex space-x-4">
+                        <span class="text-[10px] bg-white/10 px-3 py-1 rounded mono">JURISDICCIÓN: FAMILIAR</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- SCRIPT FONDO ANIMADO -->
+    <script>
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = Math.random() * 0.4 - 0.2;
+                this.speedY = Math.random() * 0.4 - 0.2;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x > canvas.width) this.x = 0;
+                if (this.x < 0) this.x = canvas.width;
+                if (this.y > canvas.height) this.y = 0;
+                if (this.y < 0) this.y = canvas.height;
+            }
+            draw() {
+                ctx.fillStyle = '#00f3ff';
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function init() {
+            for (let i = 0; i < 80; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            
+            for(let i=0; i<particles.length; i++) {
+                for(let j=i; j<particles.length; j++) {
+                    let dx = particles[i].x - particles[j].x;
+                    let dy = particles[i].y - particles[j].y;
+                    let dist = Math.sqrt(dx*dx + dy*dy);
+                    if(dist < 120) {
+                        ctx.strokeStyle = `rgba(0, 243, 255, ${0.15 - dist/800})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animate);
+        }
+
+        init();
+        animate();
+    </script>
+</body>
+</html>
